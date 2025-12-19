@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Dataset (gros fichiers)
+data/
+*.zip
+*.tar.gz
+
+# Kaggle
+kaggle.json
+.kaggle/
+
+# Images générées (optionnel - décommentez si vous ne voulez pas les commiter)
+# *.png
+# *.jpg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Résultats temporaires
+*.log
+*.tmp
+
+# PDF (optionnel - décommentez si vous ne voulez pas commiter le PDF)
+# *.pdf
